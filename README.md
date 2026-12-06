@@ -1,6 +1,7 @@
 # Mouhitha Arella
 
-**Data engineering | Applied machine learning | Research prototypes**
+**Data engineering | Applied machine learning | 
+
 
 I'm a Computer Science and Engineering graduate . I work with data pipelines and applied ML, and I'm interested in how statistical analysis and reliable data systems support better decisions.
 
